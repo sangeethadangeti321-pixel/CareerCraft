@@ -453,7 +453,7 @@ if st.session_state.page == "Home":
         """, unsafe_allow_html=True)
 
         st.image(
-            "assets/prepnova_student.png",
+            "assets/careercraft_student.png",
             use_container_width=True
         )
 
